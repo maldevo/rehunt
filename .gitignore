@@ -1,0 +1,88 @@
+# ── Python ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.whl
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Local secrets / dev helpers ──────────────────────────────────────────
+.env
+.env.*
+!.env.example
+deepseek-run.sh
+
+# ── Rehunt runtime data (never publish target data or generated reports) ─
+cache/
+targets/
+logs/
+memory/
+reports/
+/analysis/
+/api-analysis/
+/js-analysis/
+profile/
+notes/
+tools/external/
+
+# ── Bundled / unrelated internal projects ────────────────────────────────
+internal/
+extract-graph.sh
+
+# ── Local scratch and target artifacts ───────────────────────────────────
+Auth Issues
+functions.txt
+graphql_urls*.txt
+polyfills.js
+resolved.txt
+resume.cfg
+web-socket.py
+x.txt
+index.html
+index.html?*
+/*.me
+/*.com.txt
+/*-subs.txt
+/*-nums-*.txt
+/test-sql-*.txt
+*.ch.txt
+*.log
+*.jsonl
+
+# ── Personal / program-specific artifacts (never published) ──────────────
+*-apexes.txt
+talk-submission.html
+Out of Sight*
+*.pptx
+scripts/build_deck.py
+scripts/build_talk_pdf.py
+state/
+scope/
+
+# ── Local audit/build artifacts kept out of git if present ──────────────
+rehunt-workflow.pdf
+
+# ── Legacy / local secrets, keys, databases & editor noise ──────────────
+harness_data/
+*.key
+*.pem
+*.p12
+*.pfx
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.orig
+.DS_Store
+Thumbs.db

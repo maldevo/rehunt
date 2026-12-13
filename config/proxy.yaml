@@ -1,0 +1,20 @@
+# Rehunt Proxy Configuration
+# ─────────────────────────────
+# CLI flags always override these values.
+#
+# Supported proxy schemes:
+#   http://host:port
+#   https://host:port
+#   socks5://host:1080
+#   socks4://host:1080
+#
+# Examples:
+#   url: http://127.0.0.1:8080   ← Burp Suite / ZAP / mitmproxy
+#   url: socks5://127.0.0.1:1080 ← SOCKS5 tunnel
+
+proxy:
+  enabled: false
+  url: ""                   # e.g.  http://127.0.0.1:8080
+  verify_ssl: true          # set false for self-signed Burp/ZAP certificates
+  timeout: 20               # seconds per request
+  # user_agent: "Rehunt/2.0"   # optional custom UA
