@@ -152,7 +152,7 @@ rehunt recon example.com --tor --proxy http://127.0.0.1:8080 --proxy-insecure
 - **No startup network calls**: Running `rehunt --help`, `rehunt --version`, or
   `rehunt doctor` never makes automatic update or release network requests.
 - **Egress rotation (`--rotate`)**: Opt-in AWS API Gateway rotation (`auto` or
-  `always`) for blocked HTTP hosts; off by default ([docs/VPS_BATCH_RUNBOOK.md](docs/VPS_BATCH_RUNBOOK.md)).
+  `always`) for blocked HTTP hosts; off by default).
 
 ---
 
@@ -266,10 +266,6 @@ python3 scripts/make_recon_pdf.py example.com --no-exit-check
 ## Documentation
 
 - [`architecture.md`](architecture.md) — module architecture and data flow
-- [`docs/HOW_REHUNT_WORKS.md`](docs/HOW_REHUNT_WORKS.md) — stage-by-stage walkthrough
-- [`docs/ORIGIN_DISCOVERY.md`](docs/ORIGIN_DISCOVERY.md) — passive OriginIP stage & OPSEC controls
-- [`docs/VPS_BATCH_RUNBOOK.md`](docs/VPS_BATCH_RUNBOOK.md) — batch scanning and output hygiene
-- [`CHANGELOG.md`](CHANGELOG.md) — release history and breaking changes
 
 ## Development & License
 
